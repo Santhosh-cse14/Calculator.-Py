@@ -1,0 +1,8 @@
+Features:
+- Check account balance
+- Deposit money
+- Withdraw money
+- Input validation
+- Menu-driven interface
+- Continuous program execution until exit
+- Built using Python functions, loops, and conditional statements
